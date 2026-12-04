@@ -11,7 +11,7 @@ use windows::{
     },
 };
 
-// Le numéro d'identité de l'employé (ton GUID)
+
 #[allow(dead_code)]
 const CLSID_NATIVECONVERT: GUID = GUID::from_u128(0x625d08ba_123b_4441_a87b_78363629e7a9);
 
@@ -36,7 +36,6 @@ fn dossier_de_la_dll() -> Option<PathBuf> {
     }
 }
 
-// L'employé : un objet COM qui sait faire les gestes d'IExplorerCommand
 #[implement(IExplorerCommand)]
 struct CommandeNativeConvert;
 
@@ -130,7 +129,7 @@ impl IClassFactory_Impl for Usine_Impl {
     }
 }
 
-// La porte d'entrée : l'Explorateur demande "j'ai besoin de l'objet <CLSID>"
+
 #[unsafe(no_mangle)]
 pub extern "system" fn DllGetClassObject(
     rclsid: *const GUID,
@@ -152,7 +151,7 @@ pub extern "system" fn DllGetClassObject(
     }
 }
 
-// "Puis-je te décharger de la mémoire ?" : non, on reste chargé (plus simple)
+
 #[unsafe(no_mangle)]
 pub extern "system" fn DllCanUnloadNow() -> HRESULT {
     S_FALSE

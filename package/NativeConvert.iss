@@ -2,6 +2,7 @@
 #define AppVersion "0.1.0"
 #define AppExeName "NativeConvert.exe"
 
+
 [Setup]
 AppId={{7FB7B5D9-5AAB-43F7-A6D5-289E7D561B36}
 AppName={#AppName}
@@ -22,6 +23,7 @@ Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
 ChangesAssociations=yes
+CloseApplications=yes
 
 [Files]
 Source: "..\target\release\{#AppExeName}"; DestDir: "{app}"; Flags: ignoreversion

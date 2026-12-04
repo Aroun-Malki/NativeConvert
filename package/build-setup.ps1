@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-
+ //aucune idée de ce que je fais, mais ça marche --- IGNORE --- merci IA
 function Invoke-CheckedCommand {
     param(
         [Parameter(Mandatory = $true)][string]$Executable,
