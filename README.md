@@ -183,9 +183,33 @@ it does not copy files or install a separate setup package. Keep the executable
 and icon together after registration. No external conversion engine is needed
 yet because file conversion has not been implemented.
 
-The `package` directory contains an Appx manifest, but this repository does not
-include a certificate for signing packages. With the Windows 10 SDK installed,
-build an MSIX package using:
+### Build a single-file installer for users
+
+For GitHub releases, build a standalone setup executable with Inno Setup 6.
+Inno Setup is needed only on the computer that builds the installer; users
+download and run the resulting file without installing Rust or Inno Setup.
+
+```powershell
+.\package\build-setup.ps1
+```
+
+The script builds the app and creates
+`package\dist\NativeConvert-Setup-x64.exe`. The installer copies the app and
+icon, adds the context-menu entries for the current Windows user, creates a
+Start Menu shortcut, and offers to launch the app. Uninstalling removes the
+context-menu entries and installed files. It supports x64 Windows 10 build
+19041 or newer.
+
+Upload this single `.exe` to a GitHub Release for users to download. The
+generated installer is excluded from Git so build output is not committed.
+
+The setup executable is not signed by default, so Windows may show a
+SmartScreen warning. For public distribution without that warning, sign it
+with a certificate trusted by users or distribute through the Microsoft Store.
+
+For an optional MSIX package, the `package` directory contains an Appx
+manifest, but this repository does not include a certificate for signing
+packages. With the Windows 10 SDK installed, build an MSIX package using:
 
 ```powershell
 .\package\build-msix.ps1

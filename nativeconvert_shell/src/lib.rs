@@ -152,7 +152,7 @@ pub extern "system" fn DllGetClassObject(
     }
 }
 
-
+// "Puis-je te décharger de la mémoire ?" : non, on reste chargé (plus simple)
 #[unsafe(no_mangle)]
 pub extern "system" fn DllCanUnloadNow() -> HRESULT {
     S_FALSE
