@@ -35,19 +35,34 @@ Name: "{autoprograms}\{#AppName}"; Filename: "{app}\{#AppExeName}"; WorkingDir: 
 [Registry]
 Root: HKCU; Subkey: "Software\Classes\*\shell\NativeConvert"; Flags: deletekey
 
+Root: HKCU; Subkey: "Software\Classes\Directory\shell\NativeConvert"; ValueType: string; ValueName: ""; ValueData: "NativeConvert"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\Directory\shell\NativeConvert"; ValueType: string; ValueName: "MUIVerb"; ValueData: "NativeConvert"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\Directory\shell\NativeConvert"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\logo.ico"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\Directory\shell\NativeConvert"; ValueType: string; ValueName: "Position"; ValueData: "Top"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\Directory\shell\NativeConvert\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExeName}"" ""%1"""; Flags: uninsdeletekey
 
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.png\shell\NativeConvert"; ValueType: string; ValueName: ""; ValueData: "NativeConvert"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.png\shell\NativeConvert"; ValueType: string; ValueName: "MUIVerb"; ValueData: "NativeConvert"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.png\shell\NativeConvert"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\logo.ico"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.png\shell\NativeConvert"; ValueType: string; ValueName: "Position"; ValueData: "Top"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.png\shell\NativeConvert\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExeName}"" ""%1"""; Flags: uninsdeletekey
 
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpg\shell\NativeConvert"; ValueType: string; ValueName: ""; ValueData: "NativeConvert"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpg\shell\NativeConvert"; ValueType: string; ValueName: "MUIVerb"; ValueData: "NativeConvert"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpg\shell\NativeConvert"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\logo.ico"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpg\shell\NativeConvert"; ValueType: string; ValueName: "Position"; ValueData: "Top"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpg\shell\NativeConvert\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExeName}"" ""%1"""; Flags: uninsdeletekey
 
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpeg\shell\NativeConvert"; ValueType: string; ValueName: ""; ValueData: "NativeConvert"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpeg\shell\NativeConvert"; ValueType: string; ValueName: "MUIVerb"; ValueData: "NativeConvert"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpeg\shell\NativeConvert"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\logo.ico"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpeg\shell\NativeConvert"; ValueType: string; ValueName: "Position"; ValueData: "Top"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.jpeg\shell\NativeConvert\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExeName}"" ""%1"""; Flags: uninsdeletekey
 
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.webp\shell\NativeConvert"; ValueType: string; ValueName: ""; ValueData: "NativeConvert"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.webp\shell\NativeConvert"; ValueType: string; ValueName: "MUIVerb"; ValueData: "NativeConvert"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.webp\shell\NativeConvert"; ValueType: string; ValueName: "Icon"; ValueData: "{app}\logo.ico"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.webp\shell\NativeConvert"; ValueType: string; ValueName: "Position"; ValueData: "Top"; Flags: uninsdeletekey
 Root: HKCU; Subkey: "Software\Classes\SystemFileAssociations\.webp\shell\NativeConvert\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExeName}"" ""%1"""; Flags: uninsdeletekey
 
 [Run]

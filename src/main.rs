@@ -30,7 +30,10 @@ fn installer() -> std::io::Result<()> {
 
     for emplacement in emplacements() {
         let (cle, _) = hkcu.create_subkey(&emplacement)?;
+        cle.set_value("", &"NativeConvert")?;
+        cle.set_value("MUIVerb", &"NativeConvert")?;
         cle.set_value("Icon", &icone)?;
+        cle.set_value("Position", &"Top")?;
 
         let (cle_cmd, _) = hkcu.create_subkey(format!(r"{}\command", emplacement))?;
         cle_cmd.set_value("", &commande)?;

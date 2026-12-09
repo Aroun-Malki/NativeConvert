@@ -5,7 +5,7 @@
 1. Sur la page GitHub du projet, ouvre **Releases** et sélectionne la dernière version.
 2. Dans **Assets**, télécharge `NativeConvert-Setup-x64.exe`.
 3. Ouvre le fichier et suis les instructions d'installation.
-4. Fais un clic droit sur une image PNG, JPG, JPEG ou WebP, ou sur un dossier, puis sélectionne **NativeConvert**. Sous Windows 11, l'option peut se trouver dans **Afficher plus d'options**.
+4. Fais un clic droit sur une image PNG, JPG, JPEG ou WebP, ou sur un dossier, puis sélectionne **NativeConvert**.
 
 L'installation est réservée à l'utilisateur courant et ne demande pas les droits administrateur. Pour désinstaller l'application, ouvre **Paramètres > Applications > Applications installées**, puis désinstalle NativeConvert.
 
