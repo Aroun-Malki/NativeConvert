@@ -21,6 +21,14 @@ if ($thumbprint -ne $ExpectedThumbprint.Replace(' ', '').ToUpperInvariant()) {
     throw 'The bundled signing certificate does not match the certificate used to build this installer.'
 }
 
+$rootCertificate = Get-ChildItem Cert:\CurrentUser\Root |
+    Where-Object { $_.Thumbprint -eq $thumbprint } |
+    Select-Object -First 1
+if ($null -eq $rootCertificate) {
+    Import-Certificate -FilePath $CertificatePath -CertStoreLocation Cert:\CurrentUser\Root | Out-Null
+    Write-Output 'NativeConvert signing certificate added to the current user trusted root store.'
+}
+
 $trustedCertificate = Get-ChildItem Cert:\CurrentUser\TrustedPeople |
     Where-Object { $_.Thumbprint -eq $thumbprint } |
     Select-Object -First 1

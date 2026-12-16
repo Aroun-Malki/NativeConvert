@@ -51,9 +51,9 @@ begin
   end;
 
   Answer := MsgBox(
-    'NativeConvert must add its self-signed certificate to this Windows user account before the app can be installed.' +
+    'NativeConvert must add its self-signed certificate to this Windows user account trusted root store before the app can be installed.' +
     Chr(13) + Chr(10) + Chr(13) + Chr(10) +
-    'This grants trust to packages signed with this certificate. The certificate remains trusted until it is removed manually.' +
+    'This trusts packages signed with this certificate. The certificate remains trusted until it is removed manually.' +
     Chr(13) + Chr(10) + Chr(13) + Chr(10) +
     'Certificate SHA-1 thumbprint: {#CertificateThumbprint}' +
     Chr(13) + Chr(10) + Chr(13) + Chr(10) +

@@ -4,10 +4,10 @@
 
 1. Sur la page GitHub du projet, ouvre **Releases** et sélectionne la dernière version.
 2. Dans **Assets**, télécharge `NativeConvert-Setup-x64.exe`.
-3. Lance l'installeur et accepte la demande de confiance du certificat NativeConvert.
+3. Lance l'installeur et accepte la demande pour ajouter le certificat auto-signé NativeConvert aux certificats racines de confiance de ton compte Windows.
 4. Après l'installation, fais un clic droit sur une image PNG, JPG, JPEG ou WebP, ou sur un dossier. **NativeConvert** doit apparaître dans le menu principal de Windows 11.
 
-Cet installeur de test ajoute le certificat auto-signé de NativeConvert au magasin de confiance de l'utilisateur courant. Il affiche son empreinte et demande une confirmation ; le certificat reste approuvé jusqu'à sa suppression manuelle. N'accepte cette demande que si l'installeur provient de la Release officielle du projet. Windows peut également afficher un avertissement SmartScreen, car l'installeur lui-même n'est pas signé.
+Cet installeur de test ajoute le certificat auto-signé de NativeConvert aux magasins « Autorités de certification racines de confiance » et « Personnes approuvées » de l'utilisateur courant. Il affiche son empreinte et demande une confirmation ; le certificat reste approuvé jusqu'à sa suppression manuelle. N'accepte cette demande que si l'installeur provient de la Release officielle du projet. Windows peut également afficher un avertissement SmartScreen, car l'installeur lui-même n'est pas signé.
 
 Pour désinstaller NativeConvert, ouvre **Paramètres > Applications > Applications installées**, puis désinstalle le paquet NativeConvert.
 
